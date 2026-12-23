@@ -1,0 +1,19 @@
+title: Noa
+description: A home for my projects, notes on what I’m learning, and things I want to remember.
+url: https://noa-craw.github.io
+baseurl: ""
+github_url: https://github.com/Noa-Craw
+lang: en
+permalink: /notes/:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

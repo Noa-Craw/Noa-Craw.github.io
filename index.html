@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<section class="hero" aria-labelledby="intro-title">
+  <div class="hero-copy">
+    <h1 id="intro-title">Hi, I’m {{ site.title | escape }}.<br><em>Glad you’re here.</em></h1>
+    <p>{{ site.description | escape }}</p>
+    <a class="button" href="#explore">Explore the site <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="hero-image">
+    <img src="{{ '/assets/images/coastal-fog.jpg' | relative_url }}" alt="" width="1280" height="1024" fetchpriority="high">
+  </div>
+</section>
+
+<section class="explore" id="explore" aria-labelledby="explore-title" tabindex="-1">
+  <h2 id="explore-title">Around the site</h2>
+  <div class="card-grid">
+    <a class="card" href="{{ '/projects/' | relative_url }}" aria-labelledby="projects-title" aria-describedby="projects-summary">
+      <span class="card-icon" aria-hidden="true"><span class="projects-icon"></span></span>
+      <div>
+        <h3 id="projects-title">Projects</h3>
+        <p id="projects-summary">Things I’m building and experimenting with.</p>
+      </div>
+      <span class="card-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="card" href="{{ '/notes/' | relative_url }}" aria-labelledby="notes-title" aria-describedby="notes-summary">
+      <span class="card-icon" aria-hidden="true"><span class="notes-icon"></span></span>
+      <div>
+        <h3 id="notes-title">Notes</h3>
+        <p id="notes-summary">What I’m learning and thinking through.</p>
+      </div>
+      <span class="card-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>

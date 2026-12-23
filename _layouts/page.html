@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="content-page">
+  {% if page.date %}
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+  {% endif %}
+  <h1>{{ page.title | escape }}</h1>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>
